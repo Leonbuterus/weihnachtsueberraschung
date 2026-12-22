@@ -1,10 +1,11 @@
 import { useState } from 'react'
+import CodeGate from './CodeGate.jsx'
 import { ECKDATEN, FRAGEN } from './content.js'
 import HarbourMap from './HarbourMap.jsx'
 import { Harbour, Snow, TinyWorld, WinterHills, Wreath } from './Scenes.jsx'
 
 export default function App() {
-  const [step, setStep] = useState(0) // 0 = Start, 1–3 = Fragen, 4 = Auflösung
+  const [step, setStep] = useState(-1) // -1 = Code, 0 = Start, 1–3 = Fragen, 4 = Auflösung
   const [picked, setPicked] = useState(null)
 
   const go = (next) => {
@@ -22,8 +23,10 @@ export default function App() {
       <WinterHills />
       <Snow />
       <main key={step}>
-        <Wreath lit={solved ? step + 1 : step} />
-        {question ? (
+        {step >= 0 && <Wreath lit={solved ? step + 1 : step} />}
+        {step < 0 ? (
+          <CodeGate onUnlock={() => go(0)} />
+        ) : question ? (
           <>
             <h1>{question.frage}</h1>
             <div className="parcels">

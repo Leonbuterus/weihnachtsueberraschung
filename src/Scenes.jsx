@@ -46,6 +46,27 @@ export function WinterHills() {
   )
 }
 
+export function LockedGift() {
+  return (
+    <svg className="wreath" viewBox="0 0 500 330" role="img" aria-label="Ein Geschenk mit einem Herzschloss">
+      <ellipse cx="250" cy="308" rx="190" ry="18" fill="#5e0d1c" opacity=".45" />
+      <path d="M110 140H390V292q0 14-14 14H124q-14 0-14-14Z" fill="#1c5a40" />
+      <path d="M320 140h70V292q0 14-14 14H320Z" fill="#12402f" />
+      <path d="M228 140h44V306h-44Z" fill="#ffd476" />
+      <rect x="94" y="98" width="312" height="50" rx="8" fill="#2f7a55" />
+      <path d="M320 98h78q8 0 8 8v34q0 8-8 8h-78Z" fill="#1c5a40" />
+      <path d="M228 98h44v50h-44Z" fill="#ffe09a" />
+      <path d="M250 96C214 20 128 14 128 58C128 92 204 98 250 96Z" fill="#ffd476" />
+      <path d="M250 96C286 20 372 14 372 58C372 92 296 98 250 96Z" fill="#e8b04a" />
+      <path d="M238 88C208 50 160 40 158 60C158 78 208 86 238 88ZM262 88C292 50 340 40 342 60C342 78 292 86 262 88Z" fill="#a3182b" />
+      <rect x="230" y="72" width="40" height="34" rx="10" fill="#ffe09a" />
+      <path d="M225 208v-22a25 25 0 0 1 50 0v22" fill="none" stroke="#fff6ee" strokeWidth="11" />
+      <path d="M250 284C176 238 196 194 226 196Q243 198 250 214Q257 198 274 196C304 194 324 238 250 284Z" fill="#e02c3c" stroke="#fff6ee" strokeWidth="5" />
+      <path d="M250 226a9 9 0 0 1 5 16l3 14h-16l3-14a9 9 0 0 1 5-16Z" fill="#5e0d1c" />
+    </svg>
+  )
+}
+
 const CANDLES = [[118, 122], [196, 60], [304, 60], [382, 122]]
 
 function Needles({ from, to, seed }) {

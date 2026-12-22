@@ -1,5 +1,8 @@
 // Alle Texte der Seite. Hier anpassen, der Rest bleibt unverändert.
 
+// Prüfwert des Codes für die erste Seite, berechnet mit hash() aus CodeGate.jsx
+export const CODE_HASH = 3470417704
+
 // Eckdaten der Auflösung: Überschrift, Hauptzeile, Zusatzzeilen
 export const ECKDATEN = [
   ['Wann', 'Sonntag, 27. Dezember 2026', ['Nur du und ich']],
